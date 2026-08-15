@@ -1,3 +1,5 @@
+
+
 # ecg_vit  
 1D vision transformer (vit) for ecg interpretable classification  
 Code for my [blog post](https://yonigottesman.github.io/ecg/vit/deep-learning/2023/01/20/ecg-vit.html)
@@ -9,7 +11,7 @@ dependencies in `requirements.txt`
 ## Training
 `python train.py /<path>/a-large-scale-12-lead-electrocardiogram-database-for-arrhythmia-study-1.0.0/`
 
-## Plot attension
+## Plot attention
 ~~~bash
 python plot_attention.py  <wfdb_file> <model_weights_path> <lead_index>`  
 ~~~
